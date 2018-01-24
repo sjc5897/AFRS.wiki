@@ -1,1 +1,1 @@
-Welcome to the AFRS wiki!
+Welcome to my version of the Air Flight Reservation System (AFRS). This project was done by four people using agile principals. The AFRS has a small database of flights to allow from which the user can query from. Once a flight is queried a reservation can be created. For more information on this project see the attached design document or browse this wiki. 
