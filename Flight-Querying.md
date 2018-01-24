@@ -1,4 +1,4 @@
-AFRS allows connected users to query flights. The command for this is **info**,_origin_,_desination_,_[connections[,sort-order]_;. 
+AFRS allows connected users to query flights. The command for this is **info**,_origin_,_desination_,_[connections[,sort-order]_;. /n
 Origin is the 3 letter airport code of the origin. Example Boston Logan International Airport is BOS in system
  Destination is the 3 letter airport code of the destination. 
  Connections is the number of connections you want.
