@@ -1,0 +1,1 @@
+AFRS allows connected users to query flights. The command for this is **info**,_origin_,_desination_,[connections[,sort-order]
