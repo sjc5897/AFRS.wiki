@@ -1,0 +1,1 @@
+You can undo and redo creation and deletion of reservations simply by entering undo or redo. The undo and redo stack is linked to a connection id. This makes it so user one can only undo his actions and not the actions of user 2. 
